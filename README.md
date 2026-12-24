@@ -815,7 +815,7 @@ the result of the unit tests. Before you open one:
 
 1. Keep the syntax at ABAP 7.50: `abaplint.json` checks against release 7.50 and rejects newer
    statements such as `RAISE EXCEPTION NEW` (7.52) or `ENUM` (7.51).
-2. Run abaplint: `npx @abaplint/cli@2.120.70 abaplint.json`, the version the GitHub workflow runs on
+2. Run abaplint: `npx @abaplint/cli@2.120.154 abaplint.json`, the version the GitHub workflow runs on
    every pull request (older releases do not know `DEFAULT IGNORE` and report the demos).
 3. Use only SAP objects that are classic API. The workflow `classic-api` looks up the classes,
    interfaces and function modules that the sources name in the Cloudification Repository, on
